@@ -1,0 +1,23 @@
+# Counter-App
+Simple Counter App built with HTML, CSS, and JavaScript. Interactive UI with increment, decrement, and reset functionality.
+
+# Counter App
+
+A simple interactive counter built using **HTML**, **CSS**, and **JavaScript**.
+
+## Features
+- Increment and decrement the counter.
+- Reset the counter to zero.
+- Responsive design with centered layout.
+- Modern styling with Google Fonts and color feedback on button press.
+
+## Technologies Used
+- HTML5
+- CSS3 (Flexbox, Grid)
+- JavaScript (DOM manipulation)
+- Google Fonts (Roboto)
+
+## How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Nedavniy/Counter-App.git
